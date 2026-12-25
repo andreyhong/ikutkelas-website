@@ -23,7 +23,7 @@
     { title: 'Jalur A: Siswa & Mahasiswa', desc: 'Canva AI, Video Hook, CV ATS, Web Portofolio', target: '#program', modal: 'jalur-a' },
     { title: 'Jalur B: Guru, Staf & Agency', desc: 'Rapikan File, Rumus Spreadsheet, Poster PPDB', target: '#program', modal: 'jalur-b' },
     { title: 'Skema Biaya Kolektif B2B', desc: 'Rp 400rb hingga Rp 200rb/peserta (30+ org)', target: '#biaya', sc: 'biaya' },
-    { title: 'Testimoni & Contoh Karya STAB', desc: 'Ulasan Reti, Samidi, Dita, Sendi (5/5) & Karya ATM', target: '#karya' },
+    { title: 'Testimoni & Contoh Karya STAB', desc: 'Ulasan Reti, Samidi, Dita, Sendi, Nefin & Karya ATM', target: '#karya' },
     { title: 'Alur Pelaksanaan 2x2 Jam', desc: 'Diskusi, 75 file latihan, Zoom / Tatap Muka', target: '#biaya', sc: 'alur' },
     { title: 'Kontak & Jadwalkan Kelas', desc: 'WhatsApp +62 882-9925-8629 · Proposal PDF', target: '#kontak' }
   ];
@@ -131,7 +131,7 @@
       title: 'Empat Tahap Praktis dari Diskusi hingga E-Certificate',
       desc: 'Mulai dari penyesuaian jalur materi, pembagian 75 file bahan praktik sebelum hari-H, sesi interaktif via Zoom atau tatap muka, hingga rekap karya peserta dan 1x sesi konsultasi tindak lanjut untuk PIC.',
       linkText: 'Tanya Jadwal via WA',
-      linkHref: 'https://wa.me/6288299258629?text=Halo%20Andrey%2C%20saya%20mau%20diskusi%20alur%20dan%20jadwal%20kelas%20ikutkelas.com.',
+      linkHref: 'https://wa.me/6288299258629?text=Halo%20Andrey%2C%20saya%20mau%20diskusi%20alur%20dan%20jadwal%20kelas%20di%20https%3A%2F%2Fkelas.andreydigital.site%2F',
       footLeft: 'Online Zoom / Tatap Muka',
       footRight: 'Jakarta & Tangerang'
     }
