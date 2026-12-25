@@ -1332,24 +1332,23 @@ button {
 }
 
 .f-soc {
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   background: var(--card-bg);
   border: 1px solid var(--dark-border);
   color: var(--silver) !important;
-  font-size: 0.66rem !important;
-  font-weight: 600;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
 }
 
 .f-soc:hover {
   background: var(--white);
   color: #141416 !important;
   border-color: var(--white);
+  transform: translateY(-1px);
 }
 
 .footer-bottom-strip {
@@ -1746,18 +1745,16 @@ button {
   .footer-grid .f-col:nth-child(2) {
     order: 2;
     margin-top: -8px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--dark-border);
   }
 
   .footer-grid .f-col:nth-child(3) {
     order: 3;
-    padding-top: 18px;
-    border-top: 1px solid var(--dark-border);
   }
 
   .footer-grid .f-col:nth-child(4) {
     order: 4;
-    padding-top: 18px;
-    border-top: 1px solid var(--dark-border);
   }
 
   .footer-grid .f-col-wide {
